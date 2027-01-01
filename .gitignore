@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# compiled C programs
+/tinylm
+/tinylm_int8
+
+# FPGA build logs (the bitstream is kept)
+fpga/out/*
+!fpga/out/tinylm.bit
